@@ -1,14 +1,15 @@
 package livraria;
 
+import jakarta.persistence.Embeddable;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Embeddable
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Preco {
 
     private double valor;
-
-    public Preco(double valor) {
-        this.valor = valor;
-    }
-
-    public double getValor() {
-        return valor;
-    }
 }

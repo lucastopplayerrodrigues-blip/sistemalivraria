@@ -1,16 +1,17 @@
 package livraria;
 
+import jakarta.persistence.Embeddable;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Embeddable
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Email {
 
     private String endereco;
-
-    public Email(String endereco) {
-        this.endereco = endereco;
-    }
-
-    public String getEndereco() {
-        return endereco;
-    }
 
     public void mostrarEmail() {
         System.out.println("Email: " + endereco);
